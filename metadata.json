@@ -1,0 +1,6 @@
+{
+  "name": "Smart Customer Segmentation & Behaviour Analysis System",
+  "description": "Data mining, wrangling, K-Means clustering, PCA visualization, customer behaviour analytics, and Gemini AI insights platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

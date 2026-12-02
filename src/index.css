@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Fraunces', Georgia, serif;
+    --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    --paper-bg: #FAF7F2;
+    --paper-surface: #FFFFFF;
+    --paper-tint: #F3EFE6;
+    --paper-border: #E4DDD0;
+    --teal-ink: #0F3D3E;
+    --teal-deep: #0A2C2D;
+    --olive-gold: #B08D3B;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    color: #0F2E2F;
+    background-color: #FAF7F2;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, .font-display {
+    font-family: var(--font-display);
+  }
+
+  h3, h4 {
+    font-family: var(--font-sans);
+  }
+
+  .font-mono, code, pre, .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.paper-grid-bg {
+  background-color: #FAF7F2;
+  background-image:
+    linear-gradient(to right, rgba(15, 61, 62, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 61, 62, 0.035) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
